@@ -15,3 +15,4 @@ community ~$0.20-0.40/hr. Base model: Qwen2.5-7B-Instruct (unsloth 4-bit mirror;
 Career-narrative + conversation-craft QA pairs paraphrased in Tolu's voice from two MasterClass
 workbooks (Welteroth, Stephanopoulos). Source of truth: prep/workbooks/workbook_layer.md, ingested
 with `workbooks prep/workbooks/workbook_layer.md`. Raw workbook text never enters the corpus or repo.
+- Dec 25: docs/corpus-strategy.md written: the workbook layer's role (career narrative + client craft), mix shares (~80% voice / ~15% craft / rubric-only style refs), eval plan, and the hold-training-until-corpus-v2 rule.
