@@ -4,3 +4,4 @@ out/
 eval/
 __pycache__/
 *.zip
+prep/workbooks/raw/

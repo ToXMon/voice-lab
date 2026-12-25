@@ -10,3 +10,8 @@ passes Pangram. His four data mistakes are the checklist:
 Routes: Akash 4090 ~$0.30-0.60/hr -> $1-3 all-in; Kaggle free $0; RunPod/Vast
 community ~$0.20-0.40/hr. Base model: Qwen2.5-7B-Instruct (unsloth 4-bit mirror; ungated)
 (ungated, Apache-2.0). Target 200-500 clean pairs to start.
+
+## Workbook layer (added Dec 25, 2026)
+Career-narrative + conversation-craft QA pairs paraphrased in Tolu's voice from two MasterClass
+workbooks (Welteroth, Stephanopoulos). Source of truth: prep/workbooks/workbook_layer.md, ingested
+with `workbooks prep/workbooks/workbook_layer.md`. Raw workbook text never enters the corpus or repo.

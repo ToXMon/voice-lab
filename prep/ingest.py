@@ -5,6 +5,7 @@ Subcommands:
   linkedin <export_dir>   LinkedIn export CSVs (messages.csv + Shares.csv)
   xarchive <archive_dir>  unzipped X archive (tweet.js or data/tweet.js)
   github [--repos ...]    ToXMon repos: markdown docs + commit messages
+  workbooks <layer.md>    paraphrased workbook QA layer (see prep/workbooks)
   build <corpus_dir>      dedupe, filter, chunk, emit dataset/sft.jsonl + stats
 """
 import argparse, csv, glob, hashlib, json, os, re, subprocess, sys, zipfile
@@ -99,6 +100,20 @@ def cmd_github(args):
         print(f"{repo}: done")
     print(f"github: kept {files} docs, {commits} commit messages")
 
+
+def cmd_workbooks(args):
+    """Workbook layer: QA pairs paraphrased in Tolu's voice from career/communication workbooks."""
+    out_dir = args.out; os.makedirs(out_dir, exist_ok=True)
+    seen = set(); n = 0
+    text = open(args.layer, encoding="utf-8").read()
+    blocks = re.split(r"\n## ", text)
+    for block in blocks[1:]:
+        title, _, body = block.partition("\n")
+        if not body.strip():
+            continue
+        n += save_text(out_dir, "wb-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-"), body, seen)
+    print(f"workbooks: kept {n} blocks from {args.layer}")
+
 def cmd_build(args):
     files = sorted(glob.glob(os.path.join(args.corpus, "final", "*.md")))
     seen = set(); pieces = []; words_total = 0; by_src = {}
@@ -141,6 +156,7 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("linkedin"); s.add_argument("export_dir"); s.add_argument("--out", default="corpus/final"); s.add_argument("--self", default="Tolulope Shekoni"); s.set_defaults(fn=cmd_linkedin)
     s = sub.add_parser("xarchive"); s.add_argument("archive_dir"); s.add_argument("--out", default="corpus/final"); s.set_defaults(fn=cmd_xarchive)
+    s = sub.add_parser("workbooks"); s.add_argument("layer"); s.add_argument("--out", default="corpus/final"); s.set_defaults(fn=cmd_workbooks)
     s = sub.add_parser("github"); s.add_argument("--repos", nargs="*"); s.add_argument("--owner", default="ToXMon"); s.add_argument("--out", default="corpus/final"); s.add_argument("--workdir", default="corpus/_repos"); s.set_defaults(fn=cmd_github)
     s = sub.add_parser("build"); s.add_argument("corpus"); s.set_defaults(fn=cmd_build)
     args = p.parse_args(); args.fn(args)
