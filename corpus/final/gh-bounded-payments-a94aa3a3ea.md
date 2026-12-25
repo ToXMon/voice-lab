@@ -1,0 +1,1 @@
+--- name: Work item about: Implement or change one traceable project behavior title: "" labels: "" assignees: "" --- ## Requirement List the requirement identifiers. ## Change State one concrete outcome. ## Acceptance tests - [ ] Positive case: - [ ] Negative case: ## Files or modules List the expected areas of change. ## Dependencies List blocked issues or write `None`.

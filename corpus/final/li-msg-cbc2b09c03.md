@@ -1,0 +1,1 @@
+Hi Anna, I received the automatic reply email for the position for the Manager, Manufacturing Digital Transformation. I wanted to follow up to confirm if that was the algorithm decision prior to review by a person or if it was deemed by individual by background did not match. I respect any decision of course.

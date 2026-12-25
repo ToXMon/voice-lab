@@ -1,0 +1,1 @@
+Hey Johnny, nice connecting with you too! Also, sounds good I will check that out. I'm welcoming a new born in a few days but lets stay connected and I will definitely look to connect with you next time I am in the city.

@@ -1,0 +1,1 @@
+Thanks for accepting and getting back to me! Much appreciated. I’m definitely down to set up some time to talk and introduce myself more formally. I am also attending ETH Denver with a focus on building and hacking things together so just wanted to share that as well.

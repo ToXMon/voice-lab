@@ -1,0 +1,1 @@
+Hi Jiaqi I hope this message finds you well. I'm writing to reconnect with you after our time at Mylan in Morgantown, where we worked on investigation and CAPA projects. I enjoyed collaborating with you and the rest of the team.

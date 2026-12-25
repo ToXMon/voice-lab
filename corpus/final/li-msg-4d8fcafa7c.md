@@ -1,0 +1,1 @@
+Lol I mean if it’s hybrid or can be somewhat remote then I think I can accept that. Do you know if there is hybrid with that role? Regardless maybe I should stick to operational excellence lol. I don’t see requisition numbers on the postings so let me know how I should move forward. Should I just apply directly?

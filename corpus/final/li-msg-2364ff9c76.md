@@ -1,0 +1,1 @@
+Well all AI models or services that make slide decks use python as tool to generate the slide deck so I like to think it’s more customized when i run the code myself instead of the AI. Also i need to do this since I can’t use ChatGPT or non-work AI platforms they are all blocked so we are limited in using the powerful platforms

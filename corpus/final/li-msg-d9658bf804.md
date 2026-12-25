@@ -1,0 +1,1 @@
+Much appreciate the feedback! I have done zero marketing lol so even word of mouth I’d be very happy with . I haven’t set up a social profile to represent this shift but I am definitely Open to provide services for people needing general AI solutions

@@ -1,0 +1,1 @@
+I’m attending the main #JavaScript conference in the US. Join me and 10k other JS engineers. Follow this link to receive a free remote ticket. The theme of the year is AI for coding and the future of #WebDev." "" "#JSNation" " "#JSNationUS

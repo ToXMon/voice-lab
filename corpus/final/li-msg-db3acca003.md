@@ -1,0 +1,1 @@
+Hey no worries at all. I left Mylan and will be heading to Paragon bioservices in Maryland. During this transition I was just curious about the med device field versus pharma and since i resigned last week i have tons of time to research lol

@@ -1,0 +1,1 @@
+Hi Bill, I missed 90% your presentation yesterday but was quite keen to be privy to your presentation. I wanted to reach out and connect and hopefully stay connected to catch missed content and be apart of your network. thank you.

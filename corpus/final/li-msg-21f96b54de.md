@@ -1,0 +1,1 @@
+So I could modify the logic of the code vase to adjust the format of the llm response? Can you share any examples of completed responses with the rust code output for your tests or anyone else? Example prompts and what was output by the rust coder please?

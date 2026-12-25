@@ -1,0 +1,1 @@
+| **1. Historical** | Understand the past | **What happened?** | | **2. Diagnostic** | Understand the present and root causes | **What is happening?** / **Why is it happening?** | | **3. Predictive** | Forecast the future | **What is going to happen?** | | **4. Prescriptive** | Recommend interventions | **What should happen?** / **What action should we take?** |

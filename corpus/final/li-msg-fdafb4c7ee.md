@@ -1,0 +1,1 @@
+lol that’s perfect we should have a meeting to talk about war stories. I support LVV manufacturing operations in NJ as well.Also, I am currently standing up LVV at our NJ facility while remote :) might be a great fit haha

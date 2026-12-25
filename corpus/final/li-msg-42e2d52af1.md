@@ -1,0 +1,1 @@
+I follow hundreds of AI experts, startup founders, and thought leaders on X and have enabled way too many notifications lol so I tend to see things as they just are released. In particular it was from this profile : I have been mulling over your dilemma about LLM and memory and finally found something that may be of interest:

@@ -1,0 +1,1 @@
+Thanks I appreciate that, but I'm hoping this will be a brief employment until I find something more related to my interests. Sent from LinkedIn for Android On 4:24AM, 10/18/2013, Lolan Sagoe-Moses wrote: -------------------- Congratulations on the job change Tolulope!

@@ -1,0 +1,1 @@
+Hi Bailey, I recently connected with Chris Anderson from fireproof storage. He mentioned your contact as a fellow web3 enthusiasts and mentioned we may find some mutual creative value in connecting. I am currently working in a team of 3 to create a LATAM focused web3 powerball-esque lottery app.

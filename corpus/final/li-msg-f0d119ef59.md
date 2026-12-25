@@ -1,0 +1,1 @@
+Hi Selina ill send you a text tomorrow, but in the meantime feel free to check JNJ job portal for roles that you think might be a good fit. I referred you to an operator role, where I know the manager well, so if that interests you I can speak to him directly if you end up applying. I used you email in your resume, so the link to apply would be there.

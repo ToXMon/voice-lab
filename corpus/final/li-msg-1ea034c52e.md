@@ -1,0 +1,1 @@
+Hi Nicola, I just attended your talk and really enjoyed your presentation. I asked the question about the comparison to plotly libraries. Thank you for connecting with me. I am a citizen developer and data scientist in my organization and am one of few interested in the various technologies to make visualization whether static or dynamic

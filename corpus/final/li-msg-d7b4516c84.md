@@ -1,0 +1,1 @@
+Hello Mackenzie, I recently left Mylan and was contemplating trying to stay in the area for an additional period of time. I basically got fed up and resigned. Would you happen to know about the process engineer role at the reedsville PA location recently posted?

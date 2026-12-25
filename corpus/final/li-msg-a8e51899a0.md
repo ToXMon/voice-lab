@@ -1,0 +1,1 @@
+Alternatively, I’m currently in an endeavor to procure raw material supply of spunbound polypropylene and melt blown polypropylene roll good material. Given your background, would you happen to have an insight or advice on this matter? The application for the material is for medical device grade fade masks.

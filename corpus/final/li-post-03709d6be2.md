@@ -1,0 +1,1 @@
+Amazing use case of AI to help improve and optimize regulated environments using data generated from manufacturing processes and reasoning models. Would love to see more of this in cell and gene, and I personally will be looking at how to adapt these skills in complex advanced therapeutic manufacturing environments.

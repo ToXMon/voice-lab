@@ -1,0 +1,1 @@
+It appears I can redeem one course per code generated. I was able to enroll in a second course. I chose to start with smart contract investigator and fundamentals of smart contracts. So far the course content is excellent, this is an excellent resource.

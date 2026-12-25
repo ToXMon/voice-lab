@@ -1,0 +1,1 @@
+Wow! Well I hope you are ok. Don’t worry about the in house green belt. I will send you DMAIC guides and tools. In the meantime, just get a lean six sigma /green belt online certification (MSI was inexpensive for me) and leverage that with the guides and content I can share with you. Send me an email or place to send docs to you.

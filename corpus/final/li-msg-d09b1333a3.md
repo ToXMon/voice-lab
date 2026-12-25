@@ -1,0 +1,1 @@
+Thank you and yes it is quite literally expanding. I work in innovative medicine which is doing both cell and gene. My boss is hiring a project lead for lentivirus operations project management. I have to check if it’s still up but lots of roles open at JNJ currently

@@ -1,0 +1,1 @@
+# CLAUDE.md Read `AGENTS.md`. It is the single source of rules for this repo. Every tool (Claude Code, Antigravity, Codex) reads the same file. Then follow the "Session start" steps in `AGENTS.md`. Project skills live in `.agents/skills/` (`.claude/skills` points there). Use `/grill-me` before load-bearing decisions, `/tdd` at interface seams, `/handoff` when you stop.

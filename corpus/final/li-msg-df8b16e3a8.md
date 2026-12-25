@@ -1,0 +1,1 @@
+Hi Joe, I attended a web3athon session with you on Solana and wanted to connect. Your content and delivery was great. I recently went down the rabbit hole of blockchain, front-end frameworks, and decentralized applications. I think I discovered that Dev Rel is my calling, so I hope to learn from you

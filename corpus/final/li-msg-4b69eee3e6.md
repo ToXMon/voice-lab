@@ -1,0 +1,1 @@
+That would be helpful but what’s more helpful is if you find a role on the JNJ website that fits your criteria I can refer you which is typically more effective. Many roles are “hybrid” but there are also many roles in CGT that have remote designation so it may be good to set up alerts or if I see something I can just send it I can send a resume by Friday if you'd like?
