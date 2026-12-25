@@ -1,19 +1,10 @@
-# voice-lab: unsloth LoRA fine-tuning image, built for an Akash RTX 4090 lease.
-# Published to ghcr.io/toxmon/voice-lab:latest by the GitHub Actions workflow.
+# voice-lab training image, built+pushed to ghcr.io/toxmon/voice-lab:latest by CI.
 FROM pytorch/pytorch:2.4.1-cuda12.1-cudnn9-devel
-
-ENV PYTHONUNBUFFERED=1 \
-    PIP_NO_CACHE_DIR=1 \
-    TORCH_HOME=/work/cache \
-    HF_HOME=/work/cache/hf
-
-RUN pip install --upgrade pip \
- && pip install unsloth datasets trl accelerate bitsandbytes peft matplotlib
-
-WORKDIR /work
-COPY . /work/voice-lab
-RUN chmod +x /work/voice-lab/entrypoint.sh
-
-# RUN_PIPELINE=1 runs the whole SFT+DPO+receipts pipeline on start.
-# Without it the container idles so the driving agent can shell in (lease-shell).
-ENTRYPOINT ["/work/voice-lab/entrypoint.sh"]
+RUN pip install --no-cache-dir unsloth datasets trl accelerate bitsandbytes peft matplotlib
+WORKDIR /app
+COPY . /app
+ENV PYTHONUNBUFFERED=1
+# Default run: SFT on the corpus already mounted at /app/corpus/dataset/sft.jsonl
+# Override via command args in the SDL / lease-shell as needed.
+ENTRYPOINT ["python", "train_lora.py"]
+CMD ["--stage", "sft", "--data", "corpus/dataset/sft.jsonl", "--out", "out/voice"]

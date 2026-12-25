@@ -1,13 +1,16 @@
-# Akash SDL v2: single RTX 4090 lease running the voice-lab image.
-# The bid line is the ONLY thing to tune before deploy: set it to the current
-# marketplace rate for a 4090 (~$0.30-0.60/hr; check current bids first).
+# Akash SDL: RTX 4090 lease running the voice-lab training image.
+# Tune the bid to the current marketplace rate for a 4090 before deploying.
 version: "2.0"
 services:
   train:
     image: ghcr.io/toxmon/voice-lab:latest
-    env:
-      - RUN_PIPELINE=1
-      - CORPUS_URL=https://github.com/ToxMon/voice-corpus/releases/download/v1/corpus.zip
+    args:
+      - --stage
+      - sft
+      - --data
+      - corpus/dataset/sft.jsonl
+      - --out
+      - out/voice
     expose:
       - port: 8888
         as: 8888
@@ -16,7 +19,7 @@ services:
     params:
       storage:
         data:
-          mountPoint: /work
+          mountPoint: /app
           readOnly: false
 profiles:
   compute:
@@ -28,7 +31,7 @@ profiles:
           size: 48Gi
         storage:
           data:
-            size: 120Gi
+            size: 60Gi
         gpu:
           units: 1
           attributes:

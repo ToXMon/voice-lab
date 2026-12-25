@@ -1,28 +1,23 @@
 #!/bin/bash
-# Full run: corpus in -> SFT -> DPO -> receipts. Idempotent-ish: skips a stage
-# whose adapter already exists (so preemption resumes are cheap).
+# Full run, matching the current ingest/train CLIs. Run via lease-shell, or set
+# RUN_PIPELINE=1 in the SDL env. Skips stages whose outputs already exist.
 set -e
-cd /work/voice-lab
-BASE=${BASE:-unsloth/Qwen3-4B-Instruct-unsloth-bnb-4bit}
+BASE=${BASE:-unsloth/Qwen2.5-7B-Instruct-bnb-4bit}
+cd "$(dirname "$0")"
 
-if [ -n "${CORPUS_URL:-}" ] && [ ! -d corpus ]; then
-  echo "downloading corpus"
-  curl -sL -H "Authorization: Bearer ${GH_TOKEN}" -o /tmp/corpus.zip "$CORPUS_URL"
-  unzip -q /tmp/corpus.zip -d .
-fi
-
-if [ ! -d data ]; then
-  python prep/ingest.py build --corpus corpus --out data
-fi
+[ -d corpus/dataset ] || python prep/ingest.py build corpus
 
 if [ ! -d out/voice/sft ]; then
-  python train_lora.py --stage sft --data data/sft.jsonl --out out/voice --base "$BASE" --epochs 3
+  python train_lora.py --stage sft --data corpus/dataset/sft.jsonl --out out/voice --base "$BASE" --epochs 3
 fi
 
-if [ ! -d out/voice/dpo ] && [ -s data/dpo.jsonl ]; then
-  python gen_rejected.py --data data/sft.jsonl --out data/dpo.jsonl --base "$BASE" || echo "DPO rejected gen failed; skipping DPO"
-  [ -s data/dpo.jsonl ] && python train_lora.py --stage dpo --data data/dpo.jsonl --out out/voice --adapter out/voice/sft --epochs 1
+if [ ! -s corpus/dataset/dpo.jsonl ]; then
+  python gen_rejected.py --data corpus/dataset/sft.jsonl --out corpus/dataset/dpo.jsonl --base "$BASE" --n 200
+fi
+if [ ! -d out/voice/dpo ]; then
+  python train_lora.py --stage dpo --data corpus/dataset/dpo.jsonl --out out/voice --adapter out/voice/sft --epochs 1
 fi
 
-python make_receipts.py --out receipts --run-dir out/voice
+[ -d eval ] || { [ -f eval/prompts.txt ] || { mkdir -p eval; head -c 0 /dev/null; }; }
+python eval_ab.py --adapter out/voice/dpo --base "$BASE" || echo "eval skipped (needs eval/prompts.txt)"
 echo "PIPELINE DONE"
