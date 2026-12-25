@@ -1,1 +1,0 @@
-Hello Vyas, I am a solo builder and I wanted to build an SMS app that help people through career transitions called careerpivot: Could you help me get access to Plivy so I can deploy the MVP where users could use SMS or other messengers to access the service. Thank you

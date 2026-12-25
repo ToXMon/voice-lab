@@ -1,7 +1,11 @@
+# v2: all private/derived data lives outside this repo (ToXMon/voice-corpus or
+# data/private/). corpus/ and eval/ stay ignored; only the seed pieces already
+# tracked in corpus/final remain tracked.
 corpus/
 corpus/_repos/
+data/private/
 out/
 eval/
 __pycache__/
 *.zip
-prep/workbooks/raw/
+*.pyc

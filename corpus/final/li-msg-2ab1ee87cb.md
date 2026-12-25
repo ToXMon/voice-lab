@@ -1,1 +1,0 @@
-Hi Andy thank you for reaching out. I am pretty tied down to the northeast area though the opportunity does sound intriguing. Would this be Florida by chance? Besides Florida, I’m not sure I am in the position to relocate cross country.

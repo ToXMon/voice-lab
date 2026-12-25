@@ -1,1 +1,0 @@
-Hi Christian, apologies for the delay. It was a pleasure meeting you and hearing about your background. Perhaps I waited to long to try to redeem the code, but it does not appear as though the code is valid any longer. I hope I haven't missed the window to redeem. Hope all is well with you.

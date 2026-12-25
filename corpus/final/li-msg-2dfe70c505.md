@@ -1,1 +1,0 @@
-Hey Miles, hope all is well. I was just reflecting on meeting at the AI workshop in November/December and it reminded me of the upcoming tour: I just registered and there is a waitlist but wanted to let you know in case you also were still intent on attending. Unfortunately I attempted to register for next weeks second meeting in time, so it doesnt look like I can attend.

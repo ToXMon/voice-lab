@@ -1,1 +1,0 @@
-Hey Micheal, Saw the post on the workshop upcoming. I’m very interested if you still have the passes you mentioned in the post. I’ve been in pharmaceuticals for a number of years and just started digging into storytelling with data and data analysis so I’m definitely looking to expand in this field. Hope all is well. Also congrats, NVIDIA is a great company.

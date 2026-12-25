@@ -1,12 +1,12 @@
-# Corpus gaps (v1)
+# What's missing before a run (v2)
 
-- **X archive: pending.** Tolu must download it: X -> Settings -> Your account ->
-  Download an archive of your data. Unzip and run
-  `python prep/ingest.py xarchive <archive_dir> --out corpus/final`, rebuild the
-  zip, and cut release v2. Until then this corpus is LinkedIn + GitHub only.
-- **Pruning needed (curation, timour's mistake 1):** a chunk of the GitHub files
-  are agent-generated READMEs and docs, not Tolu's hand writing. Before the real
-  voice run, skim `MANIFEST.json` and delete any file that does not read like
-  Tolu. The curation rubric is prep/style_spec.md.
-- **DPO rejected pairs:** generated on the box by gen_rejected.py from the SFT
-  prompts; nothing to upload.
+- **Seed marks.** Tolu marks the 33 seed pieces K/E/X/H in the review file
+  (seed_review.md). Nothing trains until every piece is marked.
+- **Post prompts.** `post_prompts.csv` needs a real task or rough bullets per
+  post Tolu keeps (K/E). Build refuses a post without one.
+- **Interview.** 20 voice-memo answers (prep/interview_questions.md) so the
+  drafting step has raw material. Drafts get K/E/X'd the same way.
+- **Held-out.** 10 pieces Tolu wrote or said himself, listed in heldout.txt.
+- **X archive (optional).** Own tweets join as targets with sidecar prompts
+  when Tolu exports the archive: `ingest.py xarchive <dir> --out data/private/x`.
+- **Baseline scoring.** Tolu scores the baseline sheet before any training.

@@ -1,1 +1,0 @@
-Hello Carlos, I am engineer located in Maryland within the US. I am attempting to manufacture N95 masks and actively trying to source raw material per manufacturing equipment specification. I am reaching out to you in a effort to collaborate and fulfill a massive need everywhere. Please advise.

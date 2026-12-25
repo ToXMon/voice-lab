@@ -1,4 +1,4 @@
-# Style rubric — the three norths (v1)
+# Style rubric — the three norths (reference for prep/style_brief.md)
 
 The three writers Tolu named as how he wants to communicate: Allie K. Miller,
 Nader Dabit, Pieter Levels. Basis for v1 (read live Dec 25, 2026): Allie's
@@ -12,7 +12,7 @@ THEM, not as Tolu, and shipping a model that imitates a named person's corpus
 without consent is a reputation and rights landmine. Their voice enters exactly
 three ways:
 
-1. the system prompt (style_rubric_system.txt) the adapter trains under;
+1. the style brief (prep/style_brief.md) the system prompt is built from;
 2. this rubric, which decides which of TOLU's pieces count as his voice at its best;
 3. DPO labeling: chosen = pieces that pass the rubric; rejected = the base
    model's rewrite (gen_rejected.py).
@@ -63,14 +63,15 @@ His lane: ops precision meets indie speed.
 6. When the domain is pharma, regulated language is used correctly
    (validation, audit trail, change control), never as decoration.
 
-## DPO labeling
-
-- chosen: passes the rubric, reads like Tolu at his best.
-- rejected: the base model's rewrite of the same prompt — the generic
-  helpful-assistant cadence this adapter exists to beat.
 
 ## v1 honesty note
 
 The rubric rests on index pages plus one Levels post read in full. Before the
 final training run, deepen with full reads of two more pieces per writer; the
 rubric's structure will not change, the evidence should thicken.
+
+## v2 note
+
+No DPO in v2. This rubric decides which of TOLU's pieces count as his voice
+at its best (the K/E/X review) and feeds the style brief. It never feeds
+training text.

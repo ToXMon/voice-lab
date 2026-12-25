@@ -1,1 +1,0 @@
-Hi Brandon, it is nice to connect with you. I am currently seeking new opportunities to network and opportunities to work with organizations looking for continuous improvement or data driven lean operations in regulated FDA, cGMP environments, if you happen to be looking and or know of any colleagues to connect.

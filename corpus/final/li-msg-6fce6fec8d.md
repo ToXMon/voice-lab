@@ -1,1 +1,0 @@
-Hello Karen, I have an inquiry regarding market information surrounding raw materials for medical supply manufacturing (i.e. manufacturing n95 masks) if you may have time for a brief conversation or are able to refer me to someone. I would greatly appreciate it. I am working on an urgent project to potentially leverage operations and would appreciate some guidance possibly.

@@ -1,1 +1,0 @@
-Hello Chip, I wanted to reach out to see if the opportunity in St. Louis was still active. I am looking to move on from Merck to expand my horizons in Pharmaceutical, Oil, Gas, and Renewable Energy industries. Thank you for keeping in contact as I know you must be very busy.

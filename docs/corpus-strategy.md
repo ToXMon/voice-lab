@@ -1,5 +1,10 @@
 # Corpus strategy: how the layers combine before the fine-tune
 
+> v2 update (Dec 25, 2026): Tolu stripped the GitHub files and the workbook
+> layer OUT of training and moved to a real-pairs pipeline. The layer shares
+> below describe the v1 thinking; the craft slice now enters only through the
+> interview answers and the K/E/X workflow, never as workbook Q&A rows.
+
 Status Dec 25, 2026: workbook layer ingested (wb-career-narrative, wb-conversation-craft), smoke-tested through the `workbooks` subcommand. This doc is the combination plan the training run follows.
 
 ## What the two workbooks actually add

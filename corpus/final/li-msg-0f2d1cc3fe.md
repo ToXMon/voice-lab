@@ -1,1 +1,0 @@
-Hi Taylor I hope you are well. I have really enjoyed following your journey and the work you have done and continue to do. I was wondering 2 things: 1. How I can contribute to black code collective 2. If I can access the recording from Dr. Gurners talk this week Looking forward to hearing from you.

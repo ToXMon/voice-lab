@@ -1,1 +1,0 @@
-# November 2026 PMP 5-Day Cohort — Session 3 This checkpoint has been superseded by the verified complete artifacts: - `November 2026 Session 3 transcript.md` - `November 2026 Session 3 - RAG chunks.md` - `November 2026 Session 3 - Exam callouts.md`

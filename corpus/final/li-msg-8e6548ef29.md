@@ -1,1 +1,0 @@
-That’s interesting, is there a reference you can point me to for this? I’m curious to dig deeper into why Ubuntu works fine in this instance. Also I’m running MacOS so I’m assuming Ubuntu commands will work in the docker container environment even though I’m on Mac?

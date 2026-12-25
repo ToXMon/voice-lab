@@ -1,1 +1,0 @@
-Do you have any availability for early morning or late afternoon like close to 5 or beyond. Next week will be very challenging during the days. Additionally if we could speak today for the introduction that would be exceedingly helpful as well.

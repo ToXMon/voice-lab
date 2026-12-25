@@ -1,8 +1,5 @@
 {
-  "pieces": 4121,
-  "words": 1505734,
-  "by_source": {
-    "gh": 4014,
-    "li": 107
-  }
+  "seed_pieces": 33,
+  "words": 3204,
+  "note": "v2 seed set only: hand-picked LinkedIn messages + posts, K/E/X/H review pending; training data (pairs, drafts) lives outside the repo"
 }

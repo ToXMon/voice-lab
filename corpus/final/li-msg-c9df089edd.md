@@ -1,1 +1,0 @@
-Hello Kavya, I recently have transitioned into a role and project that has thrust me into applying lean business enterprise into each aspect of life. That being said some of the experiences and literature I have been exposed to have made me keen to engaging in more business opportunities.

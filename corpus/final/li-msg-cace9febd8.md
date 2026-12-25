@@ -1,1 +1,0 @@
-Hello Travis, I hope this note finds you safe and well. I am reaching out to you as an engineer, pharmaceutical professional and scientist. I currently am working on a project to fabricate and assemble n95/FFP2 masks in Baltimore, MD. We are attempting to source meltblown PP, specifically.

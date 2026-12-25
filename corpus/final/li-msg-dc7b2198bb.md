@@ -1,1 +1,0 @@
-Hi Albert, It's been some time since UVa. How have you been? I recently came across a role you posted, Data Strategy and Engineering Senior Consultant, and it really piqued my interest. Is this a role that one could be referred to before applying? Would you be open to discussing this role and me being a potential candidate?

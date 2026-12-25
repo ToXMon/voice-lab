@@ -1,1 +1,0 @@
-Hello Jensen, I am a U.S. based engineer seeking to source polypropylene material globally to manufacture N95 masks. I reach out to you in the hopes you may be willing to provide counsel in sourcing and procurement of raw material and fabric welding equipment. Hope all is well.
