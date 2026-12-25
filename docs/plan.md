@@ -8,5 +8,5 @@ passes Pangram. His four data mistakes are the checklist:
 4. blind the eval (shuffle voice model vs prompted baseline), plus Pangram.
 
 Routes: Akash 4090 ~$0.30-0.60/hr -> $1-3 all-in; Kaggle free $0; RunPod/Vast
-community ~$0.20-0.40/hr. Base model: Qwen3-4B-Instruct via unsloth 4-bit
+community ~$0.20-0.40/hr. Base model: Qwen2.5-7B-Instruct (unsloth 4-bit mirror; ungated)
 (ungated, Apache-2.0). Target 200-500 clean pairs to start.

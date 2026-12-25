@@ -70,9 +70,11 @@ def cmd_github(args):
     seen = set(); files = 0; commits = 0
     repos = args.repos
     if not repos:
-        listing = subprocess.check_output(["gh", "repo", "list", args.owner, "--limit", "100", "--json", "name"], text=True)
-        skip = {"voice-lab", "media-director-skill", "voice-corpus"}
-        repos = [r["name"] for r in json.loads(listing) if r["name"] not in skip]
+        listing = subprocess.check_output(
+            ["gh", "repo", "list", args.owner, "--limit", "100", "--json", "name", "--jq",
+             '[.[] | select(.name != "voice-lab" and .name != "media-director-skill" and .name != "voice-corpus") | .name]'],
+            text=True)
+        repos = [n for n in json.loads(listing)]
     tmp = args.workdir
     for repo in repos:
         dest = os.path.join(tmp, repo)
