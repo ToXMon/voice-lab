@@ -7,6 +7,8 @@ import argparse, json, os, time
 
 from unsloth import FastLanguageModel
 
+DEFAULT_SYSTEM = open('prep/style_system_prompt.txt').read().strip()
+
 
 def load_rows(path):
     return [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
@@ -48,7 +50,7 @@ def main():
 
         def to_text(r):
             msgs = [
-                {"role": "system", "content": r.get("system", open("prep/style_system_prompt.txt").read().strip())},
+                {"role": "system", "content": r.get("system", DEFAULT_SYSTEM)},
                 {"role": "user", "content": r["input"]},
                 {"role": "assistant", "content": r["output"]},
             ]
