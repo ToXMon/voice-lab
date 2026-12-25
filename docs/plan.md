@@ -1,0 +1,12 @@
+# Plan: beat the $4-8 voice fine-tune
+
+Timour's weekend result: LoRA SFT+DPO on Tinker, $4 SFT, $4-8 all-in, output
+passes Pangram. His four data mistakes are the checklist:
+1. only hand-written text in the dataset (one AI-edited draft biases the voice);
+2. pairs, not just finals (rough notes -> final);
+3. never train on "rewrite this AI paragraph" outputs — simplify to notes first;
+4. blind the eval (shuffle voice model vs prompted baseline), plus Pangram.
+
+Routes: Akash 4090 ~$0.30-0.60/hr -> $1-3 all-in; Kaggle free $0; RunPod/Vast
+community ~$0.20-0.40/hr. Base model: Qwen3-4B-Instruct via unsloth 4-bit
+(ungated, Apache-2.0). Target 200-500 clean pairs to start.

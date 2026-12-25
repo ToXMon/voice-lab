@@ -1,0 +1,10 @@
+# CUDA/matrix deps come from the base image; these are the training stack.
+# unsloth moves fast: on the first real run, pin the version that pip resolved
+# and commit it here so reruns are reproducible.
+unsloth
+datasets
+trl
+accelerate
+bitsandbytes
+peft
+matplotlib
